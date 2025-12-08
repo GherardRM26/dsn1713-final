@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Arya:wght@400;700&family=Noto+Sans+Thai:wght@100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+:root{
+  --red:#C31717;
+  --burgundy: #5A021A;
+  --light: #000;
+  --yellow: #FFA613;
+  --pink: #F1836A;
+  --light: #FFF;
+
+  --bs-primary-color: #C31717;
+  --bs-primary-rgb: 195, 23, 23;
+
+  --bs-secondary-color: #F1836A;
+  --bs-secondary-rgb: 241,131,106;
+
+  --bs-success-color: #5A021A;
+  --bs-success-rgb: 90,2,26;
+
+  --bs-danger-color: #FFA613;
+  --bs-danger-rgb: 255,166,19;
+
+  --bs-warning-color: #FFF;
+  --bs-warning-rgb: 255,255,255;
+
+  --bs-info-color: #000;
+  --bs-info-rgb: 0, 0, 0;
+}
+
+
+#hero {
+  height: 800px;
+  background-color: #E4E6DB;
+  background-image: url(../images/hero-image.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.hero-btn {
+  font-family: "Ubuntu", sans-serif;
+  font-weight:700;
+  font-size: 4rem;
+  color: #5A021A;
+  margin-top: 20rem;
+
+}
+
+&:hover {
+  color: white;
+}
+
+li a{
+  font-family: "Arya";
+  text-decoration: #000;
+}
+
+#our-story{
+  background-color: var(--bs-danger-color);
+  padding: 20px;
+  text-align: center;
+  font-family: "Noto Sans Thai";
+  color: var(--black);
+}
+
+#our-story img{
+  margin: 30px;
+}
+
+#reviews{
+  background-color: var(--bs-danger-color);
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  font-family: "Noto Sans Thai";
+  color: var(--black);
+}
+
+#reviews img{
+  margin: 30px;
+}
+
+.reviews-btn{
+  color: var(--yellow);
+  font-size: 1.5rem;
+  font-family: "Ubuntu";
+  margin-top: 30px;
+  border-radius: 10px
+}
+
+#desert{
+  background-color: var(--bs-danger-color);
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  font-family: "Noto Sans Thai";
+  color: var(--black);
+}
+
+#desert img{
+  margin: 30px;
+}
+
+h1{
+  text-align: center;
+  font-family: "Ubuntu";
+  color: var(--black);
+  padding-bottom: 5px;
+}
+
+h2{
+  text-align: center;
+  font-family: "Arya";
+  font-weight: 400;
+  color: var(--black);
+}
+
+
+footer{
+  padding-top: 20px;
+  font-family: "Outfit";
+  font-weight: 300;
+  color: var(--black);
+}
+
+
+#franchise-information{
+  background-image: url(../images/outside_photo_of_diner.jpg);
+  height: 500px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  padding: 40px 0;
+}
+
+.yellow-box{
+  width: 400px;
+  height: 400px;
+  margin-right: 40px;
+  margin-left: auto;
+  padding: 25px;
+}
+
+.join-btn{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 600;
+  font-size: 2rem;
+  color: #5A021A;
+  margin-top: 2rem;
+}
+
+#main-goals{
+  background-image: url(../images/image-24.jpg);
+   height: auto;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center center;
+   margin-top: 50px;
+   margin-bottom: 50px;
+ 
+ }
+ 
+ .goals-box{
+   margin-right: 50px;
+   margin-left: 50px;
+   margin-top: 80px;
+   margin-bottom: 80px;
+   width: 300px;
+   height: auto;
+   padding: 25px;
+   justify-content: center;
+ }
+
+
+ #top-cards{
+  margin-top: 60p;
+  background-color: #C31717;
+}
+
+
+.card{
+  margin: 20px;
+  padding: 10px;
+}
+
+#main-menus{
+background-color: #C31717;
+}
